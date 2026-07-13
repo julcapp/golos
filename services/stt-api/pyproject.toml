@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "golos-stt-api"
-version = "0.1.0"
+version = "0.2.0"
 description = "HTTP API for a pluggable Russian speech-to-text service"
 requires-python = ">=3.11"
 dependencies = [
@@ -15,6 +15,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+faster-whisper = [
+  "faster-whisper>=1.2,<2.0",
+]
 dev = [
   "httpx>=0.28,<1.0",
   "pytest>=8.3,<9.0",
